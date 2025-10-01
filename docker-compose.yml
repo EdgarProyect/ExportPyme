@@ -1,0 +1,50 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    container_name: exportpyme-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+    environment:
+      - DATABASE_URL=postgresql://exportpyme:exportpyme_pass@db:5432/exportpyme_db
+    depends_on:
+      - db
+
+  frontend:
+    build: ./frontend
+    container_name: exportpyme-frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/usr/src/app
+    stdin_open: true
+    tty: true
+
+  mobile:
+    build: ./mobile
+    container_name: exportpyme-mobile
+    ports:
+      - "19006:19006"
+    volumes:
+      - ./mobile:/usr/src/app
+    stdin_open: true
+    tty: true
+
+  db:
+    image: postgres:15
+    container_name: exportpyme-db
+    restart: always
+    environment:
+      POSTGRES_USER: exportpyme
+      POSTGRES_PASSWORD: exportpyme_pass
+      POSTGRES_DB: exportpyme_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+volumes:
+  db_data:

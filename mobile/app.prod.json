@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "ExportPyme",
+    "slug": "exportpyme-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.exportpyme.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.exportpyme.mobile"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "environment": "production",
+      "apiUrl": "https://api.exportpyme.com",
+      "webUrl": "https://exportpyme.com",
+      "mobileUrl": "https://mobile.exportpyme.com",
+      "appName": "ExportPyme",
+      "version": "1.0.0"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "privacy": "public"
+  }
+}

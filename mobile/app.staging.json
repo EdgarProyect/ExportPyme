@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "ExportPyme Staging",
+    "slug": "exportpyme-mobile-staging",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.exportpyme.mobile.staging"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "package": "com.exportpyme.mobile.staging"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "environment": "staging",
+      "apiUrl": "https://api-staging.exportpyme.com",
+      "webUrl": "https://staging.exportpyme.com",
+      "mobileUrl": "https://mobile-staging.exportpyme.com",
+      "appName": "ExportPyme Staging",
+      "version": "1.0.0"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "privacy": "public"
+  }
+}

@@ -1,0 +1,102 @@
+# ======================
+# GENERALES
+# ======================
+node_modules/
+dist/
+build/
+coverage/
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# ======================
+# VARIABLES DE ENTORNO - CRÍTICO PARA SEGURIDAD
+# ======================
+# Archivos .env reales (contienen secretos)
+.env
+.env.local
+.env.development
+.env.staging
+.env.production
+.env.test
+
+# Archivos específicos por servicio
+frontend/.env
+mobile/.env
+backend/.env
+backend/app/.env
+
+# Archivos de configuración con secretos
+config/secrets.json
+config/production.json
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# ======================
+# BACKEND (Python/FastAPI/Django/Flask)
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+instance/
+.venv/
+venv/
+# Archivos de entorno ya cubiertos en sección de seguridad arriba
+
+# ======================
+# FRONTEND (React/Vue/Angular)
+# ======================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+.cache/
+.next/
+out/
+.svelte-kit/
+.storybook/
+
+# ======================
+# MOBILE (React Native / Expo)
+# ======================
+.expo/
+.expo-shared/
+.expo/*
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/build/
+
+# ======================
+# DOCKER
+# ======================
+db_data/
+db_data_dev/
+db_data_prod/
+backups/
+logs/
+*.pid
+*.seed
+*.bak
+
+# Archivos de configuración Docker con secretos
+docker-compose.override.yml
+.dockerignore.local
+
+# ======================
+# SISTEMA
+# ======================
+.idea/
+.vscode/
+*.iml
+*.bak
+*.orig
